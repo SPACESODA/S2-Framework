@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: S2 Framework
+  structure:
+    - type: space
+      key: space-1
+      title: English
+      path: en
+      default: true
+      content:
+        directory: ./docs/en
