@@ -70,7 +70,7 @@ Client-First 通常不稱自己為框架，而是「指南」。它建議更嚴�
 
 CF 常常導致層層巢狀的結構，部分原因在於他們發明的 CSS「資料夾」概念，部分則是為了「靈活性」而提早做的準備。
 
-<mark style="color:red;">**MAST**</mark>
+<mark style="color:orange;">**MAST**</mark>
 
 MAST 與 S2 有相似的思維——善用 Webflow 的力量與靈活性。
 
@@ -128,7 +128,7 @@ Client-First 也對所有東西都使用完整單字，連一些常用的詞也�
 
 <mark style="color:orange;">**MAST**</mark>**&#x20;&&#x20;**<mark style="color:blue;">**Saddle Framework**</mark>
 
-S2 的類別命名策略就是從它們演變而來的，所以我們基本上有相同的理念。在 S2 中，我們[清楚地](../../guide/naming-strategies/class-naming.md)定義了 `-` 和 `_` 的用法。S2 的縮寫也略有不同。
+S2 的類別命名策略就是從它們演變而來的，所以我們基本上有相同的理念。在 S2 中，我們[清楚地](../../guide/naming-strategies/class-naming.md#id-02.-dash-or-underscore)定義了 `-` 和 `_` 的用法。S2 的縮寫也略有不同。
 
 
 

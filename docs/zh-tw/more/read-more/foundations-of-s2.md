@@ -18,6 +18,6 @@ S2 結合了 [Tailwind CSS](https://tailwindcss.com) 與其他框架的優秀想
 | Tailwind CSS                                                                                                     | Tailwind CSS 的 Utility-first 類別啟發我們打造了 **S2 Attributes**。Tailwind CSS 也影響了我們屬性與類別的命名，以及顏色的設定方式。 |
 | [**Origin UI**](https://originui.com), [**Radix UI**](https://www.radix-ui.com) & [**Flux**](https://fluxui.dev) | 一些頂尖品質的 UI 是如何打造與命名的。                                                                               |
 | Lumos                                                                                                            | Flex 工具類別與網格版面                                                                                         |
-| Googles Material Framework                                                                                       | 顏色中「**on-**」的概念                                                                                         |
+| Google Material Design                                                                                           | 顏色中「**on-**」的概念                                                                                         |
 
 #### 非常感謝他們的出色貢獻！

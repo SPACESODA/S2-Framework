@@ -53,6 +53,6 @@ icon: brackets-square
 {% step %}
 ### 工具類別
 
-框架的**工具類別（Utility Classes）**
+框架的**工具類別（Utility Classes）**。
 {% endstep %}
 {% endstepper %}

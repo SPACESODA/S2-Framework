@@ -70,7 +70,7 @@ Client-First は通常、自らをフレームワークではなく「ガイド�
 
 CF では、深くネストした構造になりがちです。その理由の一部は、彼らが考案した CSS の「フォルダ」という概念にあり、また一部は「柔軟性」のために早い段階から準備しておくためです。
 
-<mark style="color:red;">**MAST**</mark>
+<mark style="color:orange;">**MAST**</mark>
 
 MAST は S2 と似た考え方を持っています。Webflow の力と柔軟性を活かすという点です。
 
@@ -128,7 +128,7 @@ Client-First は、よく使われる用語も含めてすべて完全な単語�
 
 <mark style="color:orange;">**MAST**</mark>**&#x20;&&#x20;**<mark style="color:blue;">**Saddle Framework**</mark>
 
-S2 のクラス命名ルールは、これらから発展したものです。ですから、基本的な考え方は同じです。S2 では、`-` と `_` の使い方を[明確に](../../guide/naming-strategies/class-naming.md)定義しています。S2 の略語も少し異なります。
+S2 のクラス命名ルールは、これらから発展したものです。ですから、基本的な考え方は同じです。S2 では、`-` と `_` の使い方を[明確に](../../guide/naming-strategies/class-naming.md#id-02.-dash-or-underscore)定義しています。S2 の略語も少し異なります。
 
 
 

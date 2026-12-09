@@ -18,6 +18,6 @@ S2 は、[Tailwind CSS](https://tailwindcss.com) やその他のフレームワ�
 | Tailwind CSS                                                                                                     | Tailwind CSS のユーティリティファーストのクラスに触発されて、**S2 Attributes** を作りました。属性やクラスの命名、カラーの設定方法にも Tailwind CSS の影響があります。 |
 | [**Origin UI**](https://originui.com), [**Radix UI**](https://www.radix-ui.com) & [**Flux**](https://fluxui.dev) | 最高品質の UI がどのように作られ、どう命名されているか。                                                                                        |
 | Lumos                                                                                                            | Flex ユーティリティとグリッドレイアウト                                                                                                       |
-| Googles Material Framework                                                                                       | カラーにおける「**on-**」のコンセプト                                                                                                       |
+| Google Material Design                                                                                           | カラーにおける「**on-**」のコンセプト                                                                                                       |
 
 #### 素晴らしい仕事に心から感謝します！
