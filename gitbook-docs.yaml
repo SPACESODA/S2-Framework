@@ -9,11 +9,11 @@ site:
       default: true
       content:
         directory: ./docs/en
+        language: en
     - type: space
       key: space-ja
       title: 日本語
       path: ja
-      draft: true
       content:
         directory: ./docs/ja
         language: ja
@@ -21,7 +21,6 @@ site:
       key: space-zh-tw
       title: 繁體中文
       path: zh-tw
-      draft: true
       content:
         directory: ./docs/zh-tw
         language: zh-tw

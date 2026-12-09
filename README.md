@@ -9,7 +9,7 @@ The S2 Framework is a modern Webflow-optimized framework that provides a solid f
 **Preview and experiment on Webflow:** [Read-only mode](https://s2-framework.webflow.io/#preview)
 
 **Full Docs**  
-📘 https://s2-framework.gitbook.io
+📘 https://spacesoda.gitbook.io/s2 (English · 日本語 · 繁體中文)
 
 **Community & Support**  
 GitHub: https://github.com/SPACESODA/S2-Framework  
@@ -27,4 +27,4 @@ https://cdn.jsdelivr.net/gh/SPACESODA/S2-Framework/webflow/css/s2-attributes.min
 ---
 
 S2 Framework is marked with **Creative Commons CC0 1.0 Universal**.  
-© [Copyright and Terms](https://s2-framework.gitbook.io/docs/copyright-and-terms)
+© [Copyright and Terms](https://spacesoda.gitbook.io/s2/copyright-and-terms)
