@@ -19,7 +19,7 @@ We drew inspiration and borrowed best practices from several other popular frame
 | Tailwind CSS                                                                                                     | Tailwind CSS's utilities-first classes inspired us to create **S2 Attributes**. Tailwind CSS also affected the naming of our attributes and classes, and how colors are set up. |
 | [**Origin UI**](https://originui.com), [**Radix UI**](https://www.radix-ui.com) & [**Flux**](https://fluxui.dev) | How some of the top-quality UI are created and named.                                                                                                                           |
 | Lumos                                                                                                            | Flex Utilities and Grid Layouts                                                                                                                                                 |
-| Googles Material Framework                                                                                       | The "**on-**" concept in colors                                                                                                                                                 |
+| Google Material Design                                                                                           | The "**on-**" concept in colors                                                                                                                                                 |
 
 #### Big thanks to their excellent work!
 

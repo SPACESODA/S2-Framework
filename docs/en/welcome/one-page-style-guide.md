@@ -30,7 +30,7 @@ Are you a template creator? Since Webflow **does not allow custom code** to be e
    * The **Page Template** component
    * The **Icon: Wrapped** component
    * The **Icon** component
-   * Other unused components 0 instances
+   * Other unused components (0 instances)
 9. Clean up all unused interactions.
 10. Clean up all unused styles.
 

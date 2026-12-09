@@ -27,7 +27,7 @@ S2 keeps it simple:
 2. Use `-` to separate words of the same context.
 3. Use `_` to separate words of different contexts or child elements.
 
-Refer to the [Class Naming](https://s2-framework.gitbook.io/docs/guide-and-documentation/naming-strategies/class-naming) section for more examples.
+Refer to the [Class Naming](../../guide/naming-strategies/class-naming.md) section for more examples.
 
 ### Flexbox
 

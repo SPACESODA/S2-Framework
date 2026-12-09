@@ -38,7 +38,7 @@ Get familiar with the framework in just one or two hours!
 
 :laughing: **Step 2. Hands-on experimentation (\~30mins)**
 
-> Immerse yourself in the S2 Framework and explore its components. Use this docs as a guide as you familiarize yourself with each part. Experiment and get your hands dirty.
+> Immerse yourself in the S2 Framework and explore its components. Use these docs as a guide as you familiarize yourself with each part. Experiment and get your hands dirty.
 >
 > Explore in [Read-only mode](https://s2-framework.webflow.io/#preview).
 

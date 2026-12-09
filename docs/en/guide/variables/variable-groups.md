@@ -10,7 +10,7 @@ Variable Collections and Groups out-of-the-box in S2 Framework:
 
 | Variable Groups                           | Description                                                                                                                              |
 | ----------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| Colors <mark style="color:red;">\*</mark> | <p>Contains essential colors for selection throughout the project.<br>If you have more colors, you are recommanded to add them here.</p> |
+| Colors <mark style="color:red;">\*</mark> | <p>Contains essential colors for selection throughout the project.<br>If you have more colors, we recommend adding them here.</p> |
 | Colors - Special                          | Contains colors for specific purposes, particularly those that maintain a consistent appearance in both light and dark modes.            |
 | S2                                        | Colors for the style guide only.                                                                                                         |
 

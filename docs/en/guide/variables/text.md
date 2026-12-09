@@ -12,7 +12,7 @@ Setting up the site's font family under **Font Family** variables ensures consis
 
 ## Font Size
 
-S2 applied **Fluid Type Scale** on some key tags and classes using variables, including:
+S2 applies **Fluid Type Scale** to some key tags and classes using variables, including:
 
 * <mark style="color:purple;">**`Body`**</mark>, **`text-base`**
 * **`text-sm`**, **`text-xs`**, **`text-2xs`**, **`text-3xs`**
@@ -25,7 +25,7 @@ The **variables** for font sizes under **Text** > **Font Size** in the Variables
 **`3xs`** ← **`2xs`** ← **`xs`** ← **`sm`** ← **`base`** → **`lg`** → **`xl`** → **`2xl`** → **`3xl`**&#x20;
 
 {% hint style="info" %}
-About Fluid Type Scale and fluid values, please refer to this section: [fluid-typography.md](../basic-concepts/fluid-typography.md "mention")
+For Fluid Type Scale and fluid values, please refer to this section: [fluid-typography.md](../basic-concepts/fluid-typography.md "mention")
 {% endhint %}
 
 

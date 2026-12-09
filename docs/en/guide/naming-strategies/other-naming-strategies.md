@@ -8,7 +8,7 @@ icon: arrow-progress
 
 Use full words and standard English for variable names.
 
-Avoid lengthy names. Other than normal **hyphens** and **spaces**, avoid using underscores and other unnecessary punctuations in variable names.
+Avoid lengthy names. Other than normal **hyphens** and **spaces**, avoid using underscores and other unnecessary punctuation in variable names.
 
 Compare:
 

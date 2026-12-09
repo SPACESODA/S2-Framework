@@ -1,5 +1,5 @@
 ---
-description: Further Understanding of default "Colors" variable group in the S2 Framework.
+description: Further understanding of the default "Colors" variable group in the S2 Framework.
 icon: palette
 ---
 
@@ -26,7 +26,7 @@ By default, variables in **Colors** cover **Primary**, **Secondary**, **Accent**
 | ------------------- | ---------------------------- |
 | **Stroke**          | Color for borders and lines  |
 | **Stroke Subtle**   | Subtle stroke color          |
-| **Stroke Emphasis** | More emphasised stroke color |
+| **Stroke Emphasis** | More emphasized stroke color |
 
 |                       | Description / Purpose                          |
 | --------------------- | ---------------------------------------------- |
@@ -37,7 +37,7 @@ By default, variables in **Colors** cover **Primary**, **Secondary**, **Accent**
 
 |                  | Description / Purpose        |
 | ---------------- | ---------------------------- |
-| **Focus**        | Color of used in focus state |
+| **Focus**        | Color used in focus state    |
 | **Focus Subtle** | Light version of focus color |
 
 {% hint style="danger" %}
