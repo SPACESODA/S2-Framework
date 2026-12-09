@@ -60,13 +60,13 @@ S2 Attributes is designed to keep your project classes clean and organized. It a
 
 <summary>Does S2 Attributes cause any performance issues?</summary>
 
-No. The set of custom codes is on each page and is very small in size. It has a very minimal and insignificant impact on your site compared with other aspects.
+No. The set of custom code is on each page and is very small in size. It has a very minimal and insignificant impact on your site compared with other aspects.
 
 </details>
 
 <details>
 
-<summary>What if my project is not going to have light and dark colors.</summary>
+<summary>What if my project is not going to have light and dark colors?</summary>
 
 No problem. You can remove the feature easily:
 
@@ -125,17 +125,17 @@ Yes, absolutely.
 
 While you can remove unnecessary stuff from the cloned S2 framework (and clean up styles and interactions unused) at any time, we generally recommend that you do this after you have completed most of your site-building process. It is always handy to have them around.
 
-Besides, keeping them in the styles guild has very very minimal impact on your site's performance.
+Besides, keeping them in the style guide has a very minimal impact on your site's performance.
 
 </details>
 
 <details>
 
-<summary>Is the S2 Framework compatiable with RTL?</summary>
+<summary>Is the S2 Framework compatible with RTL?</summary>
 
 Yes.
 
-S2 Framework has been fully compatible with RTL or layout since v2.4.5.
+S2 Framework has been fully compatible with RTL layouts since v2.4.5.
 
 To enable RTL, you can add the attribute `dir="rtl"` to the `body` element.
 

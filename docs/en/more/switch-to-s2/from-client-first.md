@@ -15,7 +15,7 @@ Client-First is one of the most widely adopted frameworks in the Webflow communi
 
 ### Class Naming Convention
 
-In Client-First, `is-` is used as a prefix for combo-class names, while utility classes has no prefix and they are not easily distinguishable.
+In Client-First, `is-` is used as a prefix for combo-class names, while utility classes have no prefix and they are not easily distinguishable.
 
 In S2, we also use `is-` for combo-classes and `u-` for utility classes.
 
@@ -27,7 +27,7 @@ In S2, we want to keep it simple:
 2. Use `-` to separate words of the same context.
 3. Use `_` to separate words of different contexts or child elements.
 
-Refer to the [Class Naming](https://s2-framework.gitbook.io/docs/guide-and-documentation/naming-strategies/class-naming) section for more examples.
+Refer to the [Class Naming](../../guide/naming-strategies/class-naming.md) section for more examples.
 
 S2 also includes a few abbreviations to streamline naming.
 
@@ -41,14 +41,14 @@ S2 has no class folder concept.
 About utility classes, we suggest to use wisely. They can be difficult to track.
 
 * Do not stack or sandwich utility classes.
-* Do not modify a modifying utility class directly. Instead, create another combo class to modify the steak. For example, modifying `u-text-center` in `container` `u-text-center` is not recommended.
+* Do not modify a modifying utility class directly. Instead, create another combo class to modify the stack. For example, modifying `u-text-center` in `container` `u-text-center` is not recommended.
 * If you do not have an exact match for a utility class in mind, create and name your own class instead.
 
 ### Compatibility
 
 Finsweet offers a lot of excellent free and premium resources, and you may need to use some of them in your projects.
 
-In the world of Webflow, there is no real incompatibility. S2 is designed to work seamlessly alongside resources base on other frameworks, utilities, and add-ons.
+In the world of Webflow, there is no real incompatibility. S2 is designed to work seamlessly alongside resources based on other frameworks, utilities, and add-ons.
 
 
 

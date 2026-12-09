@@ -33,7 +33,7 @@ Utility classes can sometimes be confusing and even problematic due to some impl
 * `blog-post` <mark style="color:blue;">`u-bg-primary`</mark>
 * `blog-post` `is-today` <mark style="color:blue;">`u-bg-primary`</mark>
 
-**Still ok, but be careful not to overuse:**
+**Still OK, but be careful not to overuse:**
 
 * <mark style="color:blue;">`u-bg-primary`</mark> <mark style="color:blue;">`u-text-uppercase`</mark>
 * `blog-post` <mark style="color:blue;">`u-bg-primary`</mark> <mark style="color:blue;">`u-text-uppercase`</mark>
@@ -50,7 +50,7 @@ Utility classes can sometimes be confusing and even problematic due to some impl
 >
 > Example: `blog-post` <mark style="color:blue;">`u-bg-primary`</mark> `is-darker` `is-first`&#x20;
 >
-> You should do this instead:  `blog-post` <mark style="color:blue;">`u-bg-primary`</mark> `is-featured` \
+> You should do this instead: `blog-post` <mark style="color:blue;">`u-bg-primary`</mark> `is-featured` \
 > Or: `blog-post` `is-featured` :100:
 
 {% hint style="warning" %}
@@ -65,7 +65,7 @@ So, while this is technically possible and some may even think it is powerful, _
 
 #### Get your hands dirty!
 
-To understand how Webflow handles combo classes and utility classes stacking, you should experience your own directly in the Webflow Designer. Go to the [Read-only preview](https://s2-framework.webflow.io/?_gl=1*1knufmz*_ga*MTEzMjA1NzgwNy4xNzM4MTQwODU2*_ga_PX2FCCPV82*MTczODg5MjgzMi40NS4xLjE3Mzg4OTI4MzcuNTUuMC4xNTc5Mjg2NzM5#preview) of the S2 Framework cloneable and try it out.
+To understand how Webflow handles combo classes and utility classes stacking, you should experience it yourself in the Webflow Designer. Go to the [Read-only preview](https://s2-framework.webflow.io/?_gl=1*1knufmz*_ga*MTEzMjA1NzgwNy4xNzM4MTQwODU2*_ga_PX2FCCPV82*MTczODg5MjgzMi40NS4xLjE3Mzg4OTI4MzcuNTUuMC4xNTc5Mjg2NzM5#preview) of the S2 Framework cloneable and try it out.
 
 
 

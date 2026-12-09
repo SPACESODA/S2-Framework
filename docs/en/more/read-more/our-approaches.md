@@ -92,7 +92,7 @@ By leveraging Webflow, we want anyone to be able to start using S2 effectively w
 
 For experienced users, you can dive deeper and use the framework with custom code more smoothly throughout your project.
 
-We avoid over-styling and do not impose a strong style or design, allowing for greater flexibility. Many Bootstrap-based projects often end up looking similar with traces of obvious visual patterns due to strong visual patterns. We strive to prevent this.
+We avoid over-styling and do not impose a strong style or design, allowing for greater flexibility. Many Bootstrap-based projects end up looking similar because of their strong visual patterns. We strive to prevent this.
 
 ### What do we try to _avoid_ when building S2?
 

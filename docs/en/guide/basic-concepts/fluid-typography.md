@@ -21,7 +21,7 @@ You only need one base `clamp()` value for each variable or class. This makes ma
 
 ## The Concept
 
-The **fluid** behavior is achieved using `clamp()` function in the font-size property, allowing text to scale dynamically with the viewport. And by applying a **type scale** ratio, we can maintain smooth, harmonious typography across screen sizes without guesswork.
+The **fluid** behavior is achieved using the `clamp()` function in the font-size property, allowing text to scale dynamically with the viewport. And by applying a **type scale** ratio, we can maintain smooth, harmonious typography across screen sizes without guesswork.
 
 Let’s take a look at the diagram below:
 
@@ -60,7 +60,7 @@ Let's first take a look at the default configuration on the larger end of the sc
 | Key considerations: |                                         |
 | ------------------- | --------------------------------------- |
 | Min of `base`       | Desired min of base is 1rem (16px)      |
-| Max of `base`       | Desired max if base is 1.125rem (18rem) |
+| Max of `base`       | Desired max of base is 1.125rem (18px)  |
 | Max of `xl`         | 1.5rem, which is a reasonable size      |
 | Min of `3xl`        | 1.25rem                                 |
 | Max of `3xl`        | 2rem                                    |
@@ -122,7 +122,7 @@ Fluid Type Scale has also been applied to the heading tags and classes:
 
 As before, we can use the **Fluid Type Scale Calculator** to generate fluid values effortlessly for headings. In S2, `h6` serves as the baseline step, matching the font size of <mark style="color:purple;">`Body`</mark>.
 
-<mark style="color:blue;">✦</mark> [See our Configuration](https://www.fluid-type-scale.com/calculate?minFontSize=16\&minWidth=360\&minRatio=1.24577245\&maxFontSize=18\&maxWidth=1280\&maxRatio=1.347625\&steps=h6%2Ch5%2Ch4%2Ch3%2Ch2%2Ch1\&baseStep=h6\&prefix=_text---heading-\&useContainerWidth=false\&includeFallbacks=false\&useRems=true\&remValue=16\&decimals=3\&previewFont=Inter\&previewText=Almost+before+we+knew+it%2C+we+had+left+the+ground\&previewWidth=1280)
+<mark style="color:blue;">✦</mark> [See our configuration](https://www.fluid-type-scale.com/calculate?minFontSize=16\&minWidth=360\&minRatio=1.24577245\&maxFontSize=18\&maxWidth=1280\&maxRatio=1.347625\&steps=h6%2Ch5%2Ch4%2Ch3%2Ch2%2Ch1\&baseStep=h6\&prefix=_text---heading-\&useContainerWidth=false\&includeFallbacks=false\&useRems=true\&remValue=16\&decimals=3\&previewFont=Inter\&previewText=Almost+before+we+knew+it%2C+we+had+left+the+ground\&previewWidth=1280)
 
 | Key points: |      |
 | ----------- | ---- |
@@ -159,7 +159,7 @@ We have prepared a **Fluid Sup / Sub CSS Generator** for the S2 Framework. It is
 The generated values are applied to the Webflow Designer for the <mark style="color:purple;">**`sup`**</mark> and <mark style="color:purple;">**`sub`**</mark> tags, allowing them to scale correctly and maintain proper positioning relative to the font size.
 
 {% hint style="info" %}
-Normally, you don't need to adjust the <mark style="color:purple;">`sup`</mark> and <mark style="color:purple;">`sub`</mark> values — S2's default setup scales perfectly with any different font sizes, regardless of your typography settings.
+Normally, you don't need to adjust the <mark style="color:purple;">`sup`</mark> and <mark style="color:purple;">`sub`</mark> values — S2's default setup scales perfectly with any font size, regardless of your typography settings.
 {% endhint %}
 
 
@@ -203,13 +203,13 @@ Then, apply your custom `clamp()` values directly to the font-size in Webflow De
 
 <details>
 
-<summary>How to set up a bigger overall font sizes?</summary>
+<summary>How to set up bigger overall font sizes?</summary>
 
-If you are happy with S2's default type scales and setup, you can get an overall bigger fluid font size values effortlessly. Just follow these steps:
+If you are happy with S2's default type scales and setup, you can get bigger overall fluid font-size values effortlessly. Just follow these steps:
 
 1. Open the **Fluid Type Scale Calculator** using our configuration links.
-2. Change the **Base font size** of **Maximum (Desktop)** into e.g. 22px or 24px.
-3. Change the **Base font size** of **Minimum (Mobile)** into e.g. 18px.
+2. Change the **Base font size** of **Maximum (Desktop)** to, e.g., 22px or 24px.
+3. Change the **Base font size** of **Minimum (Mobile)** to, e.g., 18px.
 
 </details>
 

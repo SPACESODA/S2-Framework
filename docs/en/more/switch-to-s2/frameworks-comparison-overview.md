@@ -62,7 +62,7 @@ The Saddle Framework is a Developer-First, Client-Focused Webflow framework. The
 
 S2 emphasizes a simple and easy-to-understand structure. There’s no need to over-prepare or create overly complex structures. Avoid unnecessary nesting and excessive div wrapping.
 
-When building S2 Framework, we strictly follow our rules when building with S2. However, we encourage you to take advantage of the flexibility of Webflow when building your site.
+When building the S2 Framework itself, we strictly follow our own rules. However, we encourage you to take advantage of the flexibility of Webflow when building your site.
 
 <mark style="color:purple;">**Client-First**</mark>
 
@@ -70,7 +70,7 @@ Client-First does not usually call itself a framework but a "guideline". It sugg
 
 CF often results in deeply nested structures, partly due to the CSS “folder” concept they invented and partly as an early preparation for “flexibility.”
 
-<mark style="color:red;">**MAST**</mark>
+<mark style="color:orange;">**MAST**</mark>
 
 MAST shares a similar mindset with S2 — leveraging the power and flexibility of Webflow.
 
@@ -128,7 +128,7 @@ References:\
 
 <mark style="color:orange;">**MAST**</mark>**&#x20;&&#x20;**<mark style="color:blue;">**The Saddle Framework**</mark>
 
-The class naming strategies of S2 evolved from them. So, we basically share the same philosophy. In S2, we define the use of `-` and `_` in a [clear](https://s2-framework.gitbook.io/docs/guide-and-documentation/naming-strategies/class-naming#id-02.-dash-or-underscore) way. The abbreviations in S2 are also slightly different.
+The class naming strategies of S2 evolved from them. So, we basically share the same philosophy. In S2, we define the use of `-` and `_` in a [clear](../../guide/naming-strategies/class-naming.md#id-02.-dash-or-underscore) way. The abbreviations in S2 are also slightly different.
 
 
 

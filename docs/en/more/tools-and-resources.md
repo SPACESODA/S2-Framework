@@ -7,7 +7,7 @@ icon: sparkles
 
 ## Fluid Typography
 
-Fluid Type Sacle: [https://www.fluid-type-scale.com](https://www.fluid-type-scale.com/) 🔥
+Fluid Type Scale: [https://www.fluid-type-scale.com](https://www.fluid-type-scale.com/) 🔥
 
 Fluid Sup / Sub CSS Generator: [https://codepen.io/realanthonyc/pen/emOXEMz](https://codepen.io/realanthonyc/pen/emOXEMz) 🔥
 
@@ -76,7 +76,7 @@ Shopify Polaris - Color Tokens\
 
 ## Table Generator
 
-Finsweek Table (a Webflow app): [https://webflow.com/apps/detail/finsweet-table](https://webflow.com/apps/detail/finsweet-table)
+Finsweet Table (a Webflow app): [https://webflow.com/apps/detail/finsweet-table](https://webflow.com/apps/detail/finsweet-table)
 
 HTML Table Generator: [https://www.tablesgenerator.com/html\_tables](https://www.tablesgenerator.com/html_tables)
 

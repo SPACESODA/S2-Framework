@@ -21,7 +21,7 @@ Creating custom attributes is a more advanced topic. Below is a set of naming gu
 * Be aware that Webflow does not allow some attribute names.
 * Set up attributes with the same attribute name but with different values only when they are likely not to be used together.
 * An attribute can contain multiple styles. Name the attribute according to its primary purpose.
-* Spare value `true` when designing an attribute. The reason is that you can put a value `true` when a blank value doesn't work on the canvas in some cases, such as on custom elements.\
+* Reserve the value `true` when designing an attribute. The reason is that you can put the value `true` when a blank value doesn't work on the canvas in some cases, such as on custom elements.\
   Inputting `text-uppercase="true"` applies the same styles as `text-uppercase`.
 
 

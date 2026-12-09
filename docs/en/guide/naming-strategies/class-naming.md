@@ -97,7 +97,7 @@ Always use complete words other than the following abbreviations:
 | call-to-action | `cta`        | configuration | `config` |
 | information    | `info`       | subsidiary    | `sub`    |
 | alternative    | `alt`        | language      | `lang`   |
-| minium         | `min`        | reference(s)  | `ref`    |
+| minimum        | `min`        | reference(s)  | `ref`    |
 | maximum        | `max`        | % (e.g. 20%)  | `20p`    |
 
 ### Margin & Padding
