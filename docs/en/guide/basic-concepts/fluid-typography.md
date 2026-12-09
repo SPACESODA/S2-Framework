@@ -49,7 +49,7 @@ Fluid Type Scale has been applied to the Body tag and text classes in the S2 Fra
 
 **`text-sm`**, **`text-xs`**, **`text-2xs`**, **`text-3xs`**, \
 <mark style="color:purple;">**`Body`**</mark> = **`text-base`**, \
-&#xNAN;**`text-lg`**, **`text-xl`**, **`text-2xl`**, **`text-3xl`**
+**`text-lg`**, **`text-xl`**, **`text-2xl`**, **`text-3xl`**
 
 Let's first take a look at the default configuration on the larger end of the scale:
 

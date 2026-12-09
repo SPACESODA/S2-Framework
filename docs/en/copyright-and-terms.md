@@ -1,6 +1,26 @@
 ---
 description: S2 Framework is marked with CC0 1.0 Universal.
 icon: copyright
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: false
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
 ---
 
 # Copyright & Terms

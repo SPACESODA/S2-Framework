@@ -13,7 +13,7 @@ Take `[opacity="1"]` as an example, when applying this attribute to an element o
 ### Learning S2 Attributes
 
 The best way to understand attributes is to read the CSS, visit: \
-[https://github.com/SPACESODA/S2-Framework/blob/main/webflow/css/s2-attributes.css](../../../webflow/css/s2-attributes.css)
+[https://github.com/SPACESODA/S2-Framework/blob/main/webflow/css/s2-attributes.css](https://github.com/SPACESODA/S2-Framework/blob/main/webflow/css/s2-attributes.css)
 
 {% hint style="info" %}
 **Attributes can exist without a value.** However, in some cases, **custom elements** and elements within them require attributes to have a value. We can type in something like `true` in the value and it should work fine.
